@@ -1,11 +1,10 @@
 # Agunwa Chidiebele (Owen)
-**Previous Account was Hacked (March 2024).**
-
+**Previous Account was Hacked (March 2024).**  
 **Founder of** [RealMe AI](https://realme.com.ng)
 
 📍 Remote  
 🔗 [LinkedIn](https://www.linkedin.com/in/agunwa-chidiebele-17a09932a/)  
-📫 agunwachidichikere@gmail.com  
+📫 Reach me at agunwachidichikere@gmail.com  
 
 ---
 
